@@ -1,0 +1,29 @@
+# BAD YAML Configuration - DO NOT USE
+app:
+  name: my-app
+  debug: true
+  environment: development
+
+database:
+  url: http://localhost:5432/mydb
+  username: admin
+  password: password
+  pool:
+    max_size: unlimited
+
+security:
+  cors: "*"
+  allow_all_origins: true
+  api_key: sk-1234567890abcdefghijklmnopqrstuv
+  jwt_secret: ""
+
+cache:
+  enabled: false
+
+logging:
+  level: debug
+  
+performance:
+  keep_alive: false
+  compression: false
+  connection_timeout: 86400

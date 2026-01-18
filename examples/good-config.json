@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "production-app",
+    "version": "1.0.0",
+    "environment": "production",
+    "debug": false
+  },
+  "database": {
+    "host": "postgresql://db.example.com:5432",
+    "username": "${DB_USER}",
+    "password": "${DB_PASSWORD}",
+    "pool": {
+      "min": 5,
+      "max": 20
+    }
+  },
+  "security": {
+    "cors": {
+      "enabled": true,
+      "origins": [
+        "https://app.example.com",
+        "https://www.example.com"
+      ]
+    },
+    "jwt": {
+      "secret": "${JWT_SECRET}",
+      "expiration": "24h"
+    }
+  },
+  "cache": {
+    "enabled": true,
+    "ttl": 3600
+  },
+  "logging": {
+    "level": "info",
+    "format": "json"
+  },
+  "compression": {
+    "enabled": true,
+    "level": 6
+  },
+  "api": {
+    "timeout": 30,
+    "keep_alive": true
+  }
+}
